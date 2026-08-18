@@ -1,0 +1,331 @@
+{
+    "schema":  1,
+    "product":  "LazyTool",
+    "arch":  "x64",
+    "env":  "prod",
+    "buildNumber":  149,
+    "version":  "149",
+    "buildId":  "20260815-095714",
+    "fullVersion":  "149+20260815-095714",
+    "builtAtUtc":  "2026-08-15T09:57:29Z",
+    "launcher":  "updater.exe",
+    "signature":  null,
+    "signatureAlg":  "ecdsa-p256-sha256",
+    "files":  [
+                  {
+                      "path":  "bearer/qgenericbearer.dll",
+                      "size":  52344,
+                      "sha256":  "be7f3b810dff8b2e00ede641752d7dd6fe05b205eef21bb866476c385ea9dbb8"
+                  },
+                  {
+                      "path":  "concrt140.dll",
+                      "size":  326176,
+                      "sha256":  "a93c3a12a2521dc91fe7451de56f90fd12010536dd91003c57646b230e80dcf9"
+                  },
+                  {
+                      "path":  "d3dcompiler_47.dll",
+                      "size":  4525632,
+                      "sha256":  "7bc295f5a19d8e3be2d69520563f3333120cf0b9ce547b5a08498a9a97c28ee5"
+                  },
+                  {
+                      "path":  "flash/NPSWF64_11_3_300_273.dll",
+                      "size":  12315576,
+                      "sha256":  "b2292764ce0cbadb7f497ed3c92358a91cd802b51a420fba977d1e92395e7684"
+                  },
+                  {
+                      "path":  "flashax.dll",
+                      "size":  97664,
+                      "sha256":  "d5c4ef7bf02b951150df5b35de27358e1ff4ff5d506dd4dc8442e7496858d04e"
+                  },
+                  {
+                      "path":  "flashax/Flash64_11_3_300_273.ocx",
+                      "size":  12451256,
+                      "sha256":  "e7f33ef5b2563e4fb97f462585fc1a53b04cfe160528a60b0dfd85498f003f29"
+                  },
+                  {
+                      "path":  "iconengines/qsvgicon.dll",
+                      "size":  41592,
+                      "sha256":  "00933ee076dc78097e131bdaefc37ab6b5a9322893056c60978e0b807e55432a"
+                  },
+                  {
+                      "path":  "icudt59.dll",
+                      "size":  26299000,
+                      "sha256":  "cee81195e5d3c78e8038a3dcfcec858f3e5281fa1c8815c521033cbbc49414dd"
+                  },
+                  {
+                      "path":  "icuin59.dll",
+                      "size":  2092152,
+                      "sha256":  "66f7193d73040d1b951c9294ff8bc298d892b29f4ce50b0c41e9068dfed5cdb5"
+                  },
+                  {
+                      "path":  "icuuc59.dll",
+                      "size":  1509496,
+                      "sha256":  "029d25fd4f7297693628cc02057fb779b58a37b528ecc558204a2c95dfde170c"
+                  },
+                  {
+                      "path":  "imageformats/qgif.dll",
+                      "size":  37496,
+                      "sha256":  "2d114528d6efcc34deb74ea94ea0a23ba0fa0087ffcd44bc3ac305e7c46c1ea5"
+                  },
+                  {
+                      "path":  "imageformats/qicns.dll",
+                      "size":  45688,
+                      "sha256":  "34b78a9cfb29e20736ea6da354dd48ec41034a420596c78eb79fbb173b3e82f2"
+                  },
+                  {
+                      "path":  "imageformats/qico.dll",
+                      "size":  38008,
+                      "sha256":  "00d2a327000f743b60c60f67cb391becf332b46b8a367a41080875f849f6f0b3"
+                  },
+                  {
+                      "path":  "imageformats/qjpeg.dll",
+                      "size":  420984,
+                      "sha256":  "fed0c6794e909680c163843849f37d84a7be5454396ba90acd49fb4072cb32f7"
+                  },
+                  {
+                      "path":  "imageformats/qsvg.dll",
+                      "size":  30840,
+                      "sha256":  "673bd68309713485d502dae4736c0662ed4989ffc27e885838a3240f56b9a8ef"
+                  },
+                  {
+                      "path":  "imageformats/qtga.dll",
+                      "size":  30328,
+                      "sha256":  "ccc38b17ee468ccfc804a7fa478fa788c139b4b2b75b9b4873cdc671a3f248ec"
+                  },
+                  {
+                      "path":  "imageformats/qtiff.dll",
+                      "size":  386168,
+                      "sha256":  "604cf0793ccc68ec3b463584514c412b00777d4ec43058e26594891d5e1c45a2"
+                  },
+                  {
+                      "path":  "imageformats/qwbmp.dll",
+                      "size":  29304,
+                      "sha256":  "925910cc9082bd65dd987499a907e93e9d88112d2b846e7d29aa4081b11ffb7f"
+                  },
+                  {
+                      "path":  "imageformats/qwebp.dll",
+                      "size":  538744,
+                      "sha256":  "f48ed456addb637d335bcfec8c2cbde1787946a20c986d6e6d86f893efeed97a"
+                  },
+                  {
+                      "path":  "LazyTool.exe",
+                      "size":  1618816,
+                      "sha256":  "0085e877e42a09f9d4e5a3ba184c7374bf552017985e33d7d0682af3c2b7d7d8"
+                  },
+                  {
+                      "path":  "libcrypto-1_1-x64.dll",
+                      "size":  3424432,
+                      "sha256":  "6b9e2545ed2411c2cacf45cae879a82f0e0310d97671b1209d58356bc6385ce3"
+                  },
+                  {
+                      "path":  "libEGL.dll",
+                      "size":  23672,
+                      "sha256":  "b48efc62eb08624cceafa69cbdaf263b9286f28a038cd4de28f3303e4cc6033c"
+                  },
+                  {
+                      "path":  "libGLESv2.dll",
+                      "size":  3573880,
+                      "sha256":  "00b718d1fcb19a2a5741c4eb87ffd6f7fc13103c97133ae3643058c11bf5b982"
+                  },
+                  {
+                      "path":  "libssl-1_1-x64.dll",
+                      "size":  696496,
+                      "sha256":  "ba70324ff62e9bf7a18cabe94457b02d8c9fef9a810b702b70f56eb1e8030075"
+                  },
+                  {
+                      "path":  "libxml2.dll",
+                      "size":  717432,
+                      "sha256":  "412473821533343037b5e4045497daa4ecae2debc203b322a1e8814d0e997973"
+                  },
+                  {
+                      "path":  "libxslt.dll",
+                      "size":  215672,
+                      "sha256":  "9b368aae27f6dac26087788661773acf476f2c882dbe213ac78f443ae7964832"
+                  },
+                  {
+                      "path":  "lznative.dll",
+                      "size":  80256,
+                      "sha256":  "7cef3afefa19f273c6b5a0b51f3f5713fa773e31886b3b81567bfaf0ecddfd80"
+                  },
+                  {
+                      "path":  "msvcp140.dll",
+                      "size":  621600,
+                      "sha256":  "72d7bb30aaa1f7f63345f536698c6908fa24032c5b2d30b42f3f8b84102b8909"
+                  },
+                  {
+                      "path":  "msvcp140_1.dll",
+                      "size":  25120,
+                      "sha256":  "b848a00958c26885fdcc2dc44588b695aabfcd550ec1a9983253edb44725fbea"
+                  },
+                  {
+                      "path":  "msvcp140_2.dll",
+                      "size":  199704,
+                      "sha256":  "0d9947ce7af8c1c57dbd3ee02e371ca61674c33b22d9bf45dae04e6086cf04f5"
+                  },
+                  {
+                      "path":  "opengl32sw.dll",
+                      "size":  20923392,
+                      "sha256":  "963641a718f9cae2705d5299eae9b7444e84e72ab3bef96a691510dd05fa1da4"
+                  },
+                  {
+                      "path":  "platforms/qwindows.dll",
+                      "size":  1470072,
+                      "sha256":  "3c1a33ca223965a82569e039582d14e9a4b6ae3c1128c0c0853fd0c03c1f60a0"
+                  },
+                  {
+                      "path":  "position/qtposition_positionpoll.dll",
+                      "size":  49272,
+                      "sha256":  "d33e2b697cff87b14735fbe8ca4a4875cbef9a017b9bde894c6cc2a0b0ddbb2c"
+                  },
+                  {
+                      "path":  "position/qtposition_serialnmea.dll",
+                      "size":  67704,
+                      "sha256":  "b121ae77fefa749e0e472bc265079cbf552328ce0593a8bde691596873c26de2"
+                  },
+                  {
+                      "path":  "position/qtposition_winrt.dll",
+                      "size":  54904,
+                      "sha256":  "4569a512cbfccedda57535b8f0acda56ed588e550c4981e1839b2d56b7b920d5"
+                  },
+                  {
+                      "path":  "printsupport/windowsprintersupport.dll",
+                      "size":  53880,
+                      "sha256":  "8ceb1058ea094dcd52a19e25bb9ae6bc5b89971ed7e2568825c570e0fb7b3920"
+                  },
+                  {
+                      "path":  "Qt5Core.dll",
+                      "size":  6193272,
+                      "sha256":  "1e96f5193ab2a2a8dd30c8a887c94fcb56a9346b5a1a2364c3296d153746c464"
+                  },
+                  {
+                      "path":  "Qt5Gui.dll",
+                      "size":  7129720,
+                      "sha256":  "570d73aef50807468c1701a9a3b8c7980d01b732f2eed63caf83972f03adb077"
+                  },
+                  {
+                      "path":  "Qt5Network.dll",
+                      "size":  1381496,
+                      "sha256":  "78fc3788f8b581c52f9484e7f34d4cb6d464c60a3a4fd0f7c93e1fd6ebc83914"
+                  },
+                  {
+                      "path":  "Qt5Positioning.dll",
+                      "size":  330872,
+                      "sha256":  "54947fd30e0b9569409516e19f2542591f849c33f3138239967a028885fb124a"
+                  },
+                  {
+                      "path":  "Qt5PrintSupport.dll",
+                      "size":  325752,
+                      "sha256":  "1f69b0b48a150849afb16065b4864eb8db18d8b471bc7b91e0022b939c3a2f12"
+                  },
+                  {
+                      "path":  "Qt5Qml.dll",
+                      "size":  3680888,
+                      "sha256":  "a8b88fd728a9531654877b4879943091ccd1666313460cf5469a133b20626e7d"
+                  },
+                  {
+                      "path":  "Qt5QmlModels.dll",
+                      "size":  523896,
+                      "sha256":  "4c25af5778211d5ee1cfb602ec6f5b17898542cc515ef8fd2e70d000c2577cd2"
+                  },
+                  {
+                      "path":  "Qt5Qmqtt.dll",
+                      "size":  121008,
+                      "sha256":  "f2c53a1b7e17e5fd4e9d1d9bc5a6dc948c9fabfc4e13364c23c6b4afd8ffcfe4"
+                  },
+                  {
+                      "path":  "Qt5Quick.dll",
+                      "size":  4241016,
+                      "sha256":  "098c7eac3d4b8b55dcfa8250abc4d7ac068154f2ae618706122accb93cd1cc2e"
+                  },
+                  {
+                      "path":  "Qt5Sensors.dll",
+                      "size":  204920,
+                      "sha256":  "d5e7bda25390a4a88eb5049e95e5d4f8572fd3da5b97865192f1bc724c115a1d"
+                  },
+                  {
+                      "path":  "Qt5SerialPort.dll",
+                      "size":  76920,
+                      "sha256":  "e4fb826c804ac39133be8e875fc12c6c1c9b14afa13bf08d9d4ee51c65fe4e2d"
+                  },
+                  {
+                      "path":  "Qt5Svg.dll",
+                      "size":  337528,
+                      "sha256":  "89b78603bc1621b2aa7597520c2a426955a62a841b1a4b81f2e5746e9c9784da"
+                  },
+                  {
+                      "path":  "Qt5WebChannel.dll",
+                      "size":  133240,
+                      "sha256":  "4c3203c724e78cb001d4532229e9f3cad3c2cf46969445ca2775ef90c515d618"
+                  },
+                  {
+                      "path":  "Qt5WebKit.dll",
+                      "size":  56427640,
+                      "sha256":  "f6886f92f9ca2907b207b201b833d8d66f74271a0d1c4827330f1584c28c69ae"
+                  },
+                  {
+                      "path":  "Qt5WebKitWidgets.dll",
+                      "size":  283768,
+                      "sha256":  "0319960cfdfb8816c3845a2a37fcbcdd5665c447af243a88bc2751988504eedc"
+                  },
+                  {
+                      "path":  "Qt5WebSockets.dll",
+                      "size":  161400,
+                      "sha256":  "32f5ec6014fb0fb698d42c57facd71a2272358b0082ea85de083400ddf98c80c"
+                  },
+                  {
+                      "path":  "Qt5Widgets.dll",
+                      "size":  5596280,
+                      "sha256":  "db8c286e95cfc8076f2a7969218ab38949cb948021abe3a6f99b8b93a6d37e56"
+                  },
+                  {
+                      "path":  "QtWebNetworkProcess.exe",
+                      "size":  30328,
+                      "sha256":  "8ffa1bbc967c74300b62e99ae5fabbc3436c9dd2a337c66cad709b058849521c"
+                  },
+                  {
+                      "path":  "QtWebProcess.exe",
+                      "size":  38520,
+                      "sha256":  "2c4e413a86eb3f8f764dda8a5c81d1145f72d0753712b4c9ad6c15e9b3b96a9a"
+                  },
+                  {
+                      "path":  "QtWebStorageProcess.exe",
+                      "size":  30328,
+                      "sha256":  "2cad7ead0fa9cfdad76a10ea0487c7103f5fbdf9223cba1a6e25fc614654d992"
+                  },
+                  {
+                      "path":  "sensorgestures/qtsensorgestures_plugin.dll",
+                      "size":  80504,
+                      "sha256":  "d2b2b0b6f0a0c82d5be7c5ddc9b26cfa18d850b17cf153f30216836ec27493de"
+                  },
+                  {
+                      "path":  "sensorgestures/qtsensorgestures_shakeplugin.dll",
+                      "size":  30328,
+                      "sha256":  "5310594db5004550a8c228a4ea33ff7ed820a165e7574c7a4857cc854ba18711"
+                  },
+                  {
+                      "path":  "sensors/qtsensors_generic.dll",
+                      "size":  41592,
+                      "sha256":  "686c8de2de4aa8a7abf433e48e817986bdb8562280490c313b5c2fb6cd2e6b45"
+                  },
+                  {
+                      "path":  "styles/qwindowsvistastyle.dll",
+                      "size":  140408,
+                      "sha256":  "3d05dffbdde2516d02785eb8bf6d08927bd3cb65a29a8d2d3b4baac85dcfad76"
+                  },
+                  {
+                      "path":  "updater.exe",
+                      "size":  194432,
+                      "sha256":  "16a249b5f9ae6ba168629a14532f5f8e6e9e24fbe8dfd18b20332ee6cb385b55"
+                  },
+                  {
+                      "path":  "vccorlib140.dll",
+                      "size":  360480,
+                      "sha256":  "bb30804b8e8b3ab834faf554df358195f29275a29ebe7ba9584b27bc38d17f13"
+                  },
+                  {
+                      "path":  "vcruntime140.dll",
+                      "size":  79392,
+                      "sha256":  "0269bf091af2cfce2b68c41ed8bbc41353443792d657648e109736851a19df68"
+                  }
+              ]
+}
